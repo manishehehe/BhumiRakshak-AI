@@ -6,6 +6,18 @@ The app is powered by Sarvam AI, India's sovereign large language model built sp
 
 ---
 
+### Demo
+
+[Watch the demo video](https://github.com/manishehehe/BhumiRakshak-AI/releases/tag/v1.0.0) — 1 min 24 sec
+
+The demo shows:
+- Switching between English and Hindi — every part of the interface translates instantly
+- Asking land rights questions in the AI chat and getting section-specific answers from the CNT and SPT Acts
+- Clicking "Ask AI about this →" from the Know Your Rights section and getting an accurate, grounded response
+- The Legal Aid, Reference Documents, and Help panels
+
+---
+
 ### Why This Exists
 
 Jharkhand is one of the most culturally rich states in India. It is home to some of the country's oldest tribal communities — the Munda, Oraon, Ho, Santhal, and many others — each with deep roots in the land they have lived on for generations.
