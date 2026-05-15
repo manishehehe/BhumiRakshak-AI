@@ -1,0 +1,18 @@
+<svg width="220" height="56" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon mark: terrain contour lines in a rounded square -->
+  <rect x="0" y="8" width="40" height="40" rx="10" fill="#1d543a"/>
+  <path d="M5 18 C11 13 29 13 35 18" stroke="white" stroke-width="2.4" stroke-linecap="round" opacity="1"/>
+  <path d="M5 25 C11 21 29 21 35 25" stroke="white" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M5 32 C11 29 29 29 35 32" stroke="white" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+  <path d="M5 39 C11 37 29 37 35 39" stroke="white" stroke-width="2.4" stroke-linecap="round" opacity="0.28"/>
+
+  <!-- Wordmark -->
+  <text x="52" y="26" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#1e2821">BhumiRakshak</text>
+
+  <!-- AI badge -->
+  <rect x="52" y="33" width="22" height="14" rx="4" fill="#1d543a"/>
+  <text x="63" y="44" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" fill="white" text-anchor="middle">AI</text>
+
+  <!-- Tagline -->
+  <text x="80" y="44" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="400" fill="#637063">Land Rights Assistant</text>
+</svg>
